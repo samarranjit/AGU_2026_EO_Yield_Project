@@ -59,7 +59,9 @@ export const PH = {
 export const MOBILE_MAX = 820;
 export const isCompact = (W: number) => W < MOBILE_MAX;
 /** y of the node the camera is following (px from the top of the screen) */
-export const anchorOf = (W: number, H: number) => H * 0.5;
+/** height of the top navbar (px); cards are centred in the space below it */
+export const navH = (W: number) => (isCompact(W) ? 52 : 58);
+export const anchorOf = (W: number, H: number) => (isCompact(W) ? navH(W) + (H - navH(W)) / 2 : H * 0.5);
 
 export function geo(i: number, W: number, H: number) {
   const c = CHAPTERS[i];
@@ -70,7 +72,7 @@ export function geo(i: number, W: number, H: number) {
     const stemX = c.side === "center" ? W / 2 : 20;
     const left = 46;
     const right = W - 10;
-    return { compact, anchorY, stemX, left, right, width: right - left, top: H * 0.025, height: H * 0.925, dx: left - 8 - stemX, dy: 0 };
+    return { compact, anchorY, stemX, left, right, width: right - left, top: navH(W) + 4, height: H - navH(W) - 8, dx: left - 8 - stemX, dy: 0 };
   }
   const stemX = c.side === "center" ? W / 2 : c.stem * W;
   const gap = Math.max(90, W * 0.065);
@@ -80,8 +82,8 @@ export function geo(i: number, W: number, H: number) {
   if (c.side === "right") left = stemX + gap;
   if (c.side === "left") right = stemX - gap;
   const short = H < 820;
-  const top = H * (short ? 0.055 : 0.09);
-  const height = H * (short ? 0.89 : 0.84);
+  const top = Math.max(H * (short ? 0.055 : 0.09), navH(W) + 14);
+  const height = Math.min(H * (short ? 0.89 : 0.84), H - top - H * 0.035);
   const headY = top + 42;
   return {
     compact,

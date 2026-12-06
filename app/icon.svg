@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- tile in the poster's forest green -->
+  <rect width="64" height="64" rx="14" fill="#1E4636"/>
+  <!-- satellite (top right): body with two solar panels, set across the diagonal -->
+  <g transform="translate(47 16) rotate(45)">
+    <rect x="-15" y="-3.6" width="9" height="7.2" rx="1" fill="#9FC3DE"/>
+    <rect x="6" y="-3.6" width="9" height="7.2" rx="1" fill="#9FC3DE"/>
+    <rect x="-6" y="-0.9" width="12" height="1.8" fill="#F6F4EF"/>
+    <rect x="-3.6" y="-5.4" width="7.2" height="10.8" rx="1.6" fill="#F6F4EF"/>
+  </g>
+  <!-- signal arcs toward the crop -->
+  <path d="M42.2 27.3 A11 11 0 0 1 35.7 20.8" stroke="#E6B34D" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M40.2 33.6 A17.5 17.5 0 0 1 29.6 23" stroke="#E6B34D" stroke-width="2.6" fill="none" stroke-linecap="round" opacity="0.75"/>
+  <!-- crop (bottom left): a soybean sprout, stem and three leaflets, on a ground line -->
+  <path d="M8 55 H36" stroke="#8FAE9C" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M20 55 V40" stroke="#B9D9A8" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M20 42 C11 42 7.5 35 9.5 29.5 C16 29.5 20 34.5 20 42 Z" fill="#9CCB7E"/>
+  <path d="M20 42 C29 42 32.5 35 30.5 29.5 C24 29.5 20 34.5 20 42 Z" fill="#7DB563"/>
+  <path d="M20 40 C14.5 34.5 15.5 27 20 22.5 C24.5 27 25.5 34.5 20 40 Z" fill="#B9D9A8"/>
+</svg>

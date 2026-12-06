@@ -74,6 +74,8 @@ Check at least 360×740, 375×667, 390×844 and 430×932, plus 1440×900 desktop
 - **Slower transitions** between sections; same sideways motion in every multi-step section.
 - **Section labels** larger and in the poster's section colours.
 - **Conclusion** on its own card; contact and acknowledgement on a second card; QR code removed from the page.
+- **Top navbar** (`components/Nav.tsx`): mark + title; phones show the current section and a menu of all sections, desktop (≥821 px) shows the sections inline. Replaces the dot rail, bottom progress line and reading-mode select. Cards sit below it: `navH()` in `lib/story.ts` (52 px phone / 58 px desktop) feeds `geo()` and `anchorOf()`; CSS uses `--nav-h`.
+- Favicon: `app/icon.svg` (crop + satellite); `favicon.ico` removed.
 - Removed: `Unseen.tsx`, `States.tsx`, `Barc.tsx` (replaced by `Results.tsx`) and the vertical pager.
 - Known limitation: the site runs only on the lab machine; the printed QR code needs a public deployment to work for
   visitors.

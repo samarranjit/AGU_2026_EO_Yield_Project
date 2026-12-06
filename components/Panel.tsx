@@ -23,7 +23,7 @@ export default function Panel({ i, children }: { i: number; children: ReactNode 
   const style = {
     left: g.left,
     width: g.width,
-    top: g.compact ? 0 : g.top,
+    top: g.top,
     // phones: centred vertically (auto margins between top 0 and bottom 0), hugging its content
     ...(g.compact ? { bottom: 0, marginTop: "auto", marginBottom: "auto" } : {}),
     // phones: the card hugs its content (never taller than the screen); wide screens: fixed frame
