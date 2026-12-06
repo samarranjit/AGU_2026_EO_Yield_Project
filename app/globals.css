@@ -577,3 +577,12 @@ a { color: var(--primary); }
   .study-legend { gap: 0.25rem; }
   .ni { padding: 0.7rem 0.9rem; }
 }
+/* study area: the BARC field map card takes the image's own proportions, so the frame fits the map exactly */
+.study .fields-card { align-self: start; }
+.study .fields-card img { width: 100%; height: auto; aspect-ratio: 1000 / 418; object-fit: contain; padding: 0.5rem 0.6rem 0.2rem; }
+@media (min-width: 821px) {
+  .study { grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; align-content: center; gap: 1.4rem 2rem; }
+  .study-map { grid-row: 1 / span 2; align-self: center; }
+  .study-legend { align-self: end; }
+  .study .fields-card { align-self: start; }
+}
